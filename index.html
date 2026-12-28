@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Akuma Gallery | Photography</title>
+
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+
+    <body>
+        <nav class="navbar navbar-expanded-lg navbar-dark navbar-akuma">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    AKUMA <span> GALLERY</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuAkuma" aria-controls="menuAkuma" aria-expanded="false" aria-label="Abrir menú">
+                    
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuAkuma">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#galeria">
+                                Galeria
+                            </a>
+                        </li>
+
+                         <li class="nav-item">
+                            <a class="nav-link" href="proyectos.html">
+                                Proyectos
+                            </a>
+                        </li>
+
+                         <li class="nav-item">
+                            <a class="nav-link" href="agenda.html">
+                                Agenda
+                            </a>
+                        </li>
+
+                         <li class="nav-item ms-lg-3">
+                            <a class="btn btn-akuma" href="agenda.html">
+                                Agendar Sesión
+                            </a>
+                                <button type="button"
+                                class="btn btn-outline-light ms-lg-2"
+                                data-bs-toggle="offcanvas"
+                                data-bs-target="#akumaPanel">
+                                MÁS INFORMACIÓN
+                                </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+
+            <section class="hero-akuma">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-7">
+                            <p class="hero-label">
+                                PHOTOGRAPHY / VISUAL STORIES
+                            </p>
+                            <h1>
+                                CAPTURANDO
+                                <span>INSTANTES.</span>
+                                CREANDO HISTORIAS.
+                            </h1>
+                            <p class="hero-description">
+                                Un espacio dedicado a la fotografía,
+                            creatividad y producción visual.
+                            Cada imagen cuenta una historia.
+                            </p>
+
+                            <a href="#galeria" class="btn btn-akuma">
+                                Explorar galeria
+                            </a>
+                        </div>
+
+                        <div class="col-lg-5 hero-image-container">
+                            <img src="img/portada.jpg" class="img-fluid hero-image" alt="Fotografía principal de Akuma Gallery">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+<section class="gallery-akuma" id="galeria">
+
+    <div class="container">
+
+        <!-- ENCABEZADO -->
+
+        <div class="gallery-header text-center">
+
+            <p class="section-label">OUR PHOTOGRAPHY</p>
+
+            <h2>
+                EXPLORE OUR
+                <span>GALLERY.</span>
+            </h2>
+
+            <p>
+                Una colección de momentos, perspectivas
+                y experiencias capturadas a través del lente.
+            </p>
+
+        </div>
+
+        <!-- FILTROS -->
+
+        <div class="gallery-categories">
+
+            <button type="button"
+                class="category-btn active"
+                data-filter="all">
+                All
+            </button>
+
+            <button type="button"
+                class="category-btn"
+                data-filter="automotive">
+                Automotive
+            </button>
+
+            <button type="button"
+                class="category-btn"
+                data-filter="events">
+                Events
+            </button>
+
+        </div>
+
+        <!-- CUADRÍCULA DE FOTOGRAFÍAS -->
+
+        <div class="row g-4 gallery-grid">
+
+            <!-- AUTOMOTIVE 1 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="automotive">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/automotive/auto1.jpg"
+                        alt="Automotive Photography">
+
+                    <div class="gallery-overlay">
+                        <span>AUTOMOTIVE</span>
+                        <h3>Speed & Style</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- AUTOMOTIVE 2 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="automotive">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/automotive/auto2.jpg"
+                        alt="Automotive Photography">
+
+                    <div class="gallery-overlay">
+                        <span>AUTOMOTIVE</span>
+                        <h3>Machines</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- AUTOMOTIVE 3 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="automotive">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/automotive/auto3.jpg"
+                        alt="Automotive Photography">
+
+                    <div class="gallery-overlay">
+                        <span>AUTOMOTIVE</span>
+                        <h3>Automotive Moments</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- AUTOMOTIVE 4 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="automotive">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/automotive/auto4.jpg"
+                        alt="Automotive Photography">
+
+                    <div class="gallery-overlay">
+                        <span>AUTOMOTIVE</span>
+                        <h3>On The Road</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- AUTOMOTIVE 5 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="automotive">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/automotive/auto5.jpg"
+                        alt="Automotive Photography">
+
+                    <div class="gallery-overlay">
+                        <span>AUTOMOTIVE</span>
+                        <h3>Car Culture</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- AUTOMOTIVE 6 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="automotive">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/automotive/auto6.jpg"
+                        alt="Automotive Photography">
+
+                    <div class="gallery-overlay">
+                        <span>AUTOMOTIVE</span>
+                        <h3>Details</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- AUTOMOTIVE 7 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="automotive">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/automotive/auto7.jpg"
+                        alt="Automotive Photography">
+
+                    <div class="gallery-overlay">
+                        <span>AUTOMOTIVE</span>
+                        <h3>Pure Performance</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 1 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event1.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Special Moments</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 2 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event2.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Memories</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 3 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event3.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Event Stories</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 4 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event4.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Unforgettable</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 5 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event5.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Behind The Lens</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 6 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event6.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Live Moments</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 7 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event7.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Captured Moments</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 8 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event8.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Celebrations</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EVENTS 9 -->
+
+            <div class="col-md-6 col-lg-4 gallery-item"
+                data-category="events">
+
+                <div class="gallery-card">
+                    <img src="img/galeria/events/event9.jpg"
+                        alt="Event Photography">
+
+                    <div class="gallery-overlay">
+                        <span>EVENTS</span>
+                        <h3>Memories Forever</h3>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+            <section class="about-akuma">
+                <div class="container text-center">
+                    <p class="section-label">SOBRE EL PROYECTO</p>
+                    <H2>
+                        MAS QUE FOTOGRAFÍAS,
+                        <span>EXPERIENCIAS.</span>
+                    </H2>
+                    <p class="about-description">
+                        Akuma Gallery nace despues de una rodada demasiado especial para mi, 
+                        donde vi que los autos no solo juntan amigos y gustos, si no, tambien
+                        al amor, fue una rodada para celebrar el matrimonio del que ahora es una
+                        gran persona y le agradezco infinitamente, ya que sin el, Akuma Gallery
+                        no existiria.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+
+
+<!-- MODAL FOTOGRÁFICO -->
+
+<div class="modal fade" id="photoModal" tabindex="-1"
+     aria-labelledby="photoModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+
+        <div class="modal-content bg-dark border-0">
+
+            <div class="modal-header border-0">
+
+                <h5 class="modal-title text-white"
+                    id="photoModalLabel">
+                    AKUMA GALLERY
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar">
+                </button>
+
+            </div>
+
+            <div class="modal-body text-center">
+
+                <img id="modalImage"
+                     src=""
+                     alt="Fotografía ampliada"
+                     class="img-fluid">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- AKUMA OFFCANVAS -->
+
+<div class="offcanvas offcanvas-end text-bg-dark"
+     tabindex="-1"
+     id="akumaPanel"
+     aria-labelledby="akumaPanelLabel">
+
+    <div class="offcanvas-header">
+
+        <h5 class="offcanvas-title" id="akumaPanelLabel">
+            AKUMA <span class="text-danger">GALLERY</span>
+        </h5>
+
+        <button type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Cerrar">
+        </button>
+
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p class="section-label">
+            PHOTOGRAPHY / VISUAL STORIES
+        </p>
+
+        <h4 class="mb-3">
+            Capturamos momentos,
+            <span class="text-danger">creamos historias.</span>
+        </h4>
+
+        <p class="text-secondary">
+            Akuma Gallery es un espacio dedicado a la fotografía
+            automotriz, eventos y experiencias visuales.
+        </p>
+
+        <hr class="border-secondary">
+
+        <h6 class="mb-3">NUESTROS SERVICIOS</h6>
+
+        <ul class="list-unstyled">
+
+            <li class="mb-3">
+                <strong>01. Automotive Photography</strong>
+                <p class="text-secondary small">
+                    Fotografía de autos, rodadas y exhibiciones.
+                </p>
+            </li>
+
+            <li class="mb-3">
+                <strong>02. Event Photography</strong>
+                <p class="text-secondary small">
+                    Cobertura de eventos y momentos especiales.
+                </p>
+            </li>
+
+        </ul>
+
+        <hr class="border-secondary">
+
+        <h6>¿TIENES UN PROYECTO?</h6>
+
+        <p class="text-secondary small">
+            Hagamos realidad tu próxima sesión fotográfica.
+        </p>
+
+        <a href="agenda.html" class="btn btn-akuma w-100">
+            AGENDAR SESIÓN
+        </a>
+
+    </div>
+
+</div>
+
+
+        
+<!-- AKUMA FOOTER -->
+
+<footer class="akuma-footer">
+
+    <div class="container">
+
+        <div class="footer-main">
+
+            <!-- BRAND -->
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    AKUMA <span>GALLERY</span>
+                </a>
+
+                <p>
+                    Capturamos momentos, construimos historias
+                    y transformamos perspectivas en imágenes.
+                </p>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <div class="footer-navigation">
+
+                <h5>EXPLORA</h5>
+
+                <a href="index.html">Inicio</a>
+                <a href="index.html#galeria">Galería</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="agenda.html">Agenda</a>
+
+            </div>
+
+
+            <!-- SERVICES -->
+
+            <div class="footer-navigation">
+
+                <h5>ESPECIALIDADES</h5>
+
+                <a href="index.html#galeria">Automotive</a>
+                <a href="index.html#galeria">Events</a>
+                <a href="agenda.html">Sesiones fotográficas</a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-contact">
+
+                <h5>¿TIENES UN PROYECTO?</h5>
+
+                <p>
+                    Hagamos algo extraordinario juntos.
+                </p>
+
+                <a href="agenda.html" class="btn btn-akuma">
+                    AGENDAR SESIÓN
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 AKUMA GALLERY. TODOS LOS DERECHOS RESERVADOS.
+            </p>
+
+            <p class="footer-signature">
+                EVERY FRAME TELLS A STORY.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+        
+<script>
+
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const buttons = document.querySelectorAll('.category-btn');
+    const items = document.querySelectorAll('.gallery-item');
+
+    buttons.forEach(button => {
+
+        button.addEventListener('click', () => {
+
+            const selectedCategory = button.dataset.filter;
+
+            // Actualizar botón activo
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            button.classList.add('active');
+
+            // Filtrar fotografías
+            items.forEach(item => {
+
+                const category = item.dataset.category;
+
+                item.hidden = (
+                    selectedCategory !== 'all' &&
+                    selectedCategory !== category
+                );
+
+            });
+
+        });
+
+    });
+
+});
+
+
+// AKUMA GALLERY - PHOTO MODAL
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    const gallery = document.querySelector('.gallery-grid');
+    const modalElement = document.getElementById('photoModal');
+    const modalImage = document.getElementById('modalImage');
+
+    if (!gallery || !modalElement || !modalImage) {
+        console.error('No se encontró la galería o el modal.');
+        return;
+    }
+
+    if (typeof bootstrap === 'undefined') {
+        console.error('Bootstrap JavaScript no está cargado.');
+        return;
+    }
+
+    const photoModal = bootstrap.Modal.getOrCreateInstance(modalElement);
+
+    gallery.addEventListener('click', function (event) {
+
+        const image = event.target.closest('.gallery-card img');
+
+        if (!image) return;
+
+        modalImage.src = image.src;
+        modalImage.alt = image.alt;
+
+        photoModal.show();
+
+    });
+
+});
+
+
+</script>
+    </body>
+</html>
