@@ -1541,3 +1541,221 @@ body {
         width: 100%;
     }
 }
+
+
+/* =================================
+   AKUMA MERCH - HERO
+================================= */
+
+.merch-hero {
+    min-height: 78vh;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.94) 0%,
+            rgba(0, 0, 0, 0.75) 55%,
+            rgba(0, 0, 0, 0.35) 100%
+        ),
+        url('../img/portada.jpg') center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    padding: 100px 0;
+    color: var(--akuma-white);
+}
+
+.merch-hero-content {
+    max-width: 800px;
+}
+
+.merch-hero h1 {
+    font-family: var(--font-secondary);
+    font-size: clamp(48px, 8vw, 100px);
+    font-weight: 800;
+    line-height: 1;
+    margin: 25px 0;
+}
+
+.merch-hero h1 span {
+    display: block;
+    color: var(--akuma-red);
+}
+
+.merch-description {
+    max-width: 600px;
+    color: #cccccc;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.merch-hero-index {
+    position: absolute;
+    bottom: 25px;
+    right: 5%;
+
+    display: flex;
+    gap: 25px;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #cccccc;
+}
+
+/* =================================
+   AKUMA MERCH - COLLECTION HEADER
+================================= */
+
+.merch-collection {
+    background: var(--akuma-black);
+    color: var(--akuma-white);
+    padding: 110px 0;
+}
+
+.merch-collection .projects-section-header {
+    margin-bottom: 60px;
+}
+
+.merch-collection .projects-section-header h2 {
+    color: var(--akuma-white);
+}
+
+.merch-collection .projects-section-header h2 span {
+    color: var(--akuma-red);
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 576px) {
+
+    .merch-hero {
+        min-height: 65vh;
+        padding: 75px 0;
+    }
+
+    .merch-hero-index {
+        right: 20px;
+        gap: 12px;
+        font-size: 9px;
+    }
+
+    .merch-collection {
+        padding: 75px 0;
+    }
+
+}
+
+
+/* =================================
+   AKUMA MERCH - PRODUCT CATALOG
+================================= */
+
+.merch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 22px;
+}
+
+.merch-card {
+    min-width: 0;
+}
+
+.merch-image {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #262626;
+}
+
+.merch-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.merch-card:hover .merch-image img {
+    transform: scale(1.06);
+}
+
+.merch-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(0, 0, 0, 0.75);
+    color: white;
+    padding: 8px 12px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.merch-product-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 18px 0;
+    border-bottom: 1px solid #383838;
+}
+
+.merch-product-info h3 {
+    font-family: var(--font-secondary);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.merch-product-info p {
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.merch-product-info > span {
+    color: var(--akuma-red);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .merch-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .merch-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MERCH CONCEPT NOTICE */
+
+.merch-concept-notice {
+    border-left: 3px solid var(--akuma-red);
+    padding: 12px 20px;
+    margin-bottom: 40px;
+    background: #202020;
+}
+
+.merch-concept-notice span {
+    color: var(--akuma-red);
+    font-family: var(--font-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.merch-concept-notice p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 8px 0 0;
+}
