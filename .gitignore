@@ -1,0 +1,6 @@
+# Archivos del sistema macOS
+.DS_Store
+**/.DS_Store
+
+# Archivos temporales
+*.log
